@@ -2,7 +2,7 @@
   <img src="https://www.gitskins.com/api/section/hero?username=aka-duda4a&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F181859435%3Fv%3D4" alt="aka-duda4a hero visual" />
 </p>
 
-<p align="center"><b>Maria </b> · Frontend or full-stack engineer<br/><sub>Building in public on GitHub.</sub></p>
+<p align="center"><b>Maria </b><br/><sub>Building in public on GitHub.</sub></p>
 
 <p align="center"><a href="https://github.com/aka-duda4a">GitHub</a></p>
 
